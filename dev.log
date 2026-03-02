@@ -1,0 +1,12 @@
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at <unknown> (Error: listen EADDRINUSE: address already in use :::3000)
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  p GET / 200 in 269ms (compile: 60ms, render: 209ms)
+✓ Compiled in 155ms
+✓ Compiled in 250ms
+ GET / 200 in 282ms (compile: 57ms, render: 225ms)
